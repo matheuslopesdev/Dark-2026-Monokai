@@ -719,5 +719,22 @@
                 "foreground": "#FD971F"
             }
         }
-    ]
+    ],
+    "semanticTokenColors": {
+        "class": { "foreground": "#66D9EF", "fontStyle": "italic" },
+        "interface": { "foreground": "#66D9EF", "fontStyle": "italic" },
+        "enum": { "foreground": "#66D9EF", "fontStyle": "italic" },
+        "struct": { "foreground": "#66D9EF", "fontStyle": "italic" },
+        "type": { "foreground": "#66D9EF", "fontStyle": "italic" },
+        "typeParameter": { "foreground": "#66D9EF", "fontStyle": "italic" },
+        "class.declaration": { "foreground": "#A6E22E", "fontStyle": "underline" },
+        "interface.declaration": { "foreground": "#A6E22E", "fontStyle": "underline" },
+        "enum.declaration": { "foreground": "#A6E22E", "fontStyle": "underline" },
+        "struct.declaration": { "foreground": "#A6E22E", "fontStyle": "underline" },
+        "type.declaration": { "foreground": "#A6E22E", "fontStyle": "underline" },
+        "typeParameter.declaration": { "foreground": "#A6E22E", "fontStyle": "underline" },
+        "namespace:apex": { "foreground": "#66D9EF", "fontStyle": "italic" },
+        "decorator:apex": { "foreground": "#66D9EF", "fontStyle": "italic" },
+        "parameter:apex": { "foreground": "#F8F8F2", "fontStyle": "" }
+    }
 }

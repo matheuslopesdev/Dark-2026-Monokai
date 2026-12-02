@@ -2,7 +2,7 @@
     "name": "dark-2026-monokai",
     "displayName": "Dark 2026 Monokai",
     "description": "The 2026 Dark workbench with Monokai syntax colors. VS Code's new chrome, classic Monokai code.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "publisher": "matheuslopesdev",
     "license": "MIT",
     "icon": "icon.png",
